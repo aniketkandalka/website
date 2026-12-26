@@ -1,6 +1,4 @@
 import os
-
-data = os.listdir()
-
-print(os.get_blocking())
-print(os.chdir())
+# we are using os module for getting directory
+print(os.listdir())
+print(os.getcwd())
